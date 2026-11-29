@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [1539-kth-missing-positive-number](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1552-magnetic-force-between-two-balls) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2965-find-missing-and-repeated-values](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2965-find-missing-and-repeated-values) |
 ## Sorting
 |  |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0905-sort-array-by-parity](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1051-height-checker) |
 | [1552-magnetic-force-between-two-balls](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1552-magnetic-force-between-two-balls) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Two Pointers
 |  |
 | ------- |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1552-magnetic-force-between-two-balls) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Queue
 |  |
 | ------- |
@@ -267,4 +270,8 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0852-peak-index-in-a-mountain-array) |
+## Greedy
+|  |
+| ------- |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2517-maximum-tastiness-of-candy-basket) |
 <!---LeetCode Topics End-->
