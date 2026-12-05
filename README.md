@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0229-majority-element-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0349-intersection-of-two-arrays) |
+| [0410-split-array-largest-sum](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0493-reverse-pairs) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0162-find-peak-element](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0162-find-peak-element) |
 | [0349-intersection-of-two-arrays](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0367-valid-perfect-square) |
+| [0410-split-array-largest-sum](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0704-binary-search) |
@@ -211,9 +213,11 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0053-maximum-subarray](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0410-split-array-largest-sum](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1248-count-number-of-nice-subarrays) |
@@ -273,5 +277,6 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 ## Greedy
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2517-maximum-tastiness-of-candy-basket) |
 <!---LeetCode Topics End-->
