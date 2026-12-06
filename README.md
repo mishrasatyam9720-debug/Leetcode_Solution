@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0367-valid-perfect-square](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0367-valid-perfect-square) |
 | [1248-count-number-of-nice-subarrays](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1248-count-number-of-nice-subarrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2965-find-missing-and-repeated-values) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -291,4 +292,8 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2517-maximum-tastiness-of-candy-basket) |
+## Number Theory
+|  |
+| ------- |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3658-gcd-of-odd-and-even-sums) |
 <!---LeetCode Topics End-->
