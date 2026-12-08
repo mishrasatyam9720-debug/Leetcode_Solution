@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0383-ransom-note](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0389-find-the-difference) |
+| [1021-remove-outermost-parentheses](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1021-remove-outermost-parentheses) |
 ## Sliding Window
 |  |
 | ------- |
@@ -296,4 +297,12 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 |  |
 | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3658-gcd-of-odd-and-even-sums) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
