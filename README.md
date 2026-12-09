@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0383-ransom-note](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0389-find-the-difference) |
+| [0796-rotate-string](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1021-remove-outermost-parentheses) |
 ## Sliding Window
 |  |
@@ -315,4 +316,8 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0014-longest-common-prefix) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
