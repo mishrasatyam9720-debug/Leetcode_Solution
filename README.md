@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0002-add-two-numbers) |
+| [0328-odd-even-linked-list](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0328-odd-even-linked-list) |
 ## Recursion
 |  |
 | ------- |
