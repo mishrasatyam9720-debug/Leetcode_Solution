@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0215-kth-largest-element-in-an-array) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0215-kth-largest-element-in-an-array) |
 ## Quickselect
 |  |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0023-merge-k-sorted-lists) |
 | [0493-reverse-pairs](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -337,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | ------- |
 | [0002-add-two-numbers](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0023-merge-k-sorted-lists) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0141-linked-list-cycle) |
@@ -358,4 +362,8 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | ------- |
 | [0141-linked-list-cycle](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0142-linked-list-cycle-ii) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
