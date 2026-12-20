@@ -11,9 +11,9 @@ public:
         temp.push_back(candidates[i]);
         collection_combination(ans,candidates,candidates[i]+sum,target,i+1,temp) ;
         temp.pop_back() ;
-        while (i + 1 < candidates.size() &&
+          while (i + 1 < candidates.size() &&
                candidates[i] == candidates[i + 1]) {
-            i++ ;   
+            i++;
         }
 
         collection_combination(ans,candidates,sum,target,i+1,temp) ;
