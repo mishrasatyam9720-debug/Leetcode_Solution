@@ -13,9 +13,11 @@ public:
         temp.pop_back() ;
         while (i + 1 < candidates.size() &&
                candidates[i] == candidates[i + 1]) {
-            i++;
+            i++ ;   
         }
+
         collection_combination(ans,candidates,sum,target,i+1,temp) ;
+        
     }
     vector<vector<int>> combinationSum2(vector<int>& candidates, int target) {
         vector<vector<int>>ans ;
