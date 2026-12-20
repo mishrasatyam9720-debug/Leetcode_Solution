@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0128-longest-consecutive-sequence) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0090-subsets-ii) |
 | [0389-find-the-difference](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0389-find-the-difference) |
 ## Counting Sort
 |  |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0022-generate-parentheses](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0046-permutations) |
+| [0090-subsets-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0090-subsets-ii) |
 ## Union-Find
 |  |
 | ------- |
