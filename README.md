@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0389-find-the-difference](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0389-find-the-difference) |
 | [0796-rotate-string](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1021-remove-outermost-parentheses) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Sliding Window
 |  |
 | ------- |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | ------- |
 | [0090-subsets-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0090-subsets-ii) |
 | [0389-find-the-difference](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0389-find-the-difference) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Counting Sort
 |  |
 | ------- |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0046-permutations](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0046-permutations) |
 | [0090-subsets-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0216-combination-sum-iii) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Union-Find
 |  |
 | ------- |
