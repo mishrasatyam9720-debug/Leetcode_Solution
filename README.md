@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0090-subsets-ii) |
+| [0191-number-of-1-bits](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0191-number-of-1-bits) |
 | [0389-find-the-difference](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0389-find-the-difference) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Counting Sort
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0023-merge-k-sorted-lists](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [0493-reverse-pairs](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0493-reverse-pairs) |
