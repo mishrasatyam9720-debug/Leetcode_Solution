@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0048-rotate-image](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0367-valid-perfect-square) |
 | [1248-count-number-of-nice-subarrays](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1248-count-number-of-nice-subarrays) |
 | [1922-count-good-numbers](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1922-count-good-numbers) |
@@ -396,4 +397,8 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0051-n-queens) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
