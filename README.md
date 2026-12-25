@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | ------- |
 | [0090-subsets-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0090-subsets-ii) |
 | [0191-number-of-1-bits](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0389-find-the-difference) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Counting Sort
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0048-rotate-image](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0367-valid-perfect-square) |
 | [1248-count-number-of-nice-subarrays](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1248-count-number-of-nice-subarrays) |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0002-add-two-numbers](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0234-palindrome-linked-list) |
 | [1922-count-good-numbers](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1922-count-good-numbers) |
 ## Floyd's Cycle Finding Algorithm
