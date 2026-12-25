@@ -1,15 +1,12 @@
 class Solution {
 public:
     int minBitFlips(int start, int goal) {
-        int n = start ^ goal;
         int ans = 0;
 
-        while(n > 0) {
-            
-            if(n%2 == 1) {
+        for(int i = 0; i < 32; i++) {
+            if((start & (1 << i)) != (goal & (1 << i))) {
                 ans++;
             }
-           n=n/2 ;
         }
 
         return ans;
