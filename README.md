@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2643-row-with-maximum-ones](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2643-row-with-maximum-ones) |
 | [2965-find-missing-and-repeated-values](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2965-find-missing-and-repeated-values) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0560-subarray-sum-equals-k](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1248-count-number-of-nice-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
