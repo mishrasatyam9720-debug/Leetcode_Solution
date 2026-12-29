@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0560-subarray-sum-equals-k](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0860-lemonade-change](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0875-koko-eating-bananas) |
 | [0905-sort-array-by-parity](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0905-sort-array-by-parity) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0860-lemonade-change) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Number Theory
 |  |
