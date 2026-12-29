@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0349-intersection-of-two-arrays](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0455-assign-cookies](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0540-single-element-in-a-sorted-array) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0349-intersection-of-two-arrays](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0455-assign-cookies](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1051-height-checker) |
 | [1552-magnetic-force-between-two-balls](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1552-magnetic-force-between-two-balls) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0234-palindrome-linked-list](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0905-sort-array-by-parity) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | ------- |
 | [0056-merge-intervals](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0455-assign-cookies) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -359,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
+| [0455-assign-cookies](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Number Theory
 |  |
