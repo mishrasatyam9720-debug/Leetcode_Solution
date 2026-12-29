@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0260-single-number-iii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0260-single-number-iii) |
 | [0389-find-the-difference](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0389-find-the-difference) |
 | [0672-bulb-switcher-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0672-bulb-switcher-ii) |
+| [1486-xor-operation-in-an-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1486-xor-operation-in-an-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Counting Sort
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0367-valid-perfect-square](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0367-valid-perfect-square) |
 | [0672-bulb-switcher-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0672-bulb-switcher-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1248-count-number-of-nice-subarrays) |
+| [1486-xor-operation-in-an-array](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1486-xor-operation-in-an-array) |
 | [1922-count-good-numbers](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/1922-count-good-numbers) |
 | [2965-find-missing-and-repeated-values](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/2965-find-missing-and-repeated-values) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/3658-gcd-of-odd-and-even-sums) |
