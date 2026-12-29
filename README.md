@@ -439,4 +439,8 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0672-bulb-switcher-ii) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
