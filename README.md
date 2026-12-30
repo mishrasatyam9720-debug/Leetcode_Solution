@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | [0051-n-queens](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0074-search-a-2d-matrix) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 | ------- |
 | [0022-generate-parentheses](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0131-palindrome-partitioning) |
@@ -363,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview!  - Created using
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/mishrasatyam9720-debug/Leetcode_Solution/tree/master/0860-lemonade-change) |
